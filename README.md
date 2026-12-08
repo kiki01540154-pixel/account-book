@@ -1,6 +1,6 @@
-# 💰 개인 가계부 프로그램 (Personal Account Book)
+# 개인 가계부 프로그램 (Personal Account Book)
 
-> 문제해결및실습: JAVA (009956-004) 2026-2 개인 프로젝트
+> 문제해결및실습: JAVA 개인 프로젝트
 
 ## 1. 문제 정의 및 목표
 
@@ -78,7 +78,7 @@ account-book/
                                            Income       Expense
 ```
 
-### 수업 내용 적용
+### 사용한 Java 핵심 개념
 
 | 개념 | 적용 위치 |
 |---|---|
